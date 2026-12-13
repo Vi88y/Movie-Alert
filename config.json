@@ -1,8 +1,8 @@
 {
   "detector": "venue_date",
-  "movie": "Ramayana",
-  "requested_date": "20261214",
+  "movie": "Avengers: Doomsday (English - All)",
+  "requested_date": "20261217",
   "venue_code": "RAKK",
   "venue_label": "Rakki Cinemas: OMR, Kelambakkam",
-  "url_template": "https://in.bookmyshow.com/movies/chennai/Ramayana/buytickets/ET00526287/{date}"
+  "url_template": "https://in.bookmyshow.com/movies/chennai/avengers-doomsday/buytickets/ET00526287/{date}?etCodes=*&language=english&refEventCode=ET00526287"
 }
